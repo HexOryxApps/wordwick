@@ -15,4 +15,4 @@ Private by design: no accounts, no ads, no tracking.
 - [Privacy Policy](privacy)
 - [Support](support)
 
-HexOryx Apps · [hexoryxapps.support@gmail.com](mailto:hexoryxapps.support@gmail.com)
+Hex Oryx · [hexoryxapps.support@gmail.com](mailto:hexoryxapps.support@gmail.com)

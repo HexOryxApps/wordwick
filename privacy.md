@@ -5,14 +5,14 @@ title: Privacy Policy
 # WordWick Privacy Policy
 
 **Effective date:** 29 November 2026  
-**Developer:** HexOryx Apps  
+**Developer:** Hex Oryx  
 **Contact:** [hexoryxapps.support@gmail.com](mailto:hexoryxapps.support@gmail.com)
 
 WordWick keeps what you enter on your device. The app has no user accounts or developer servers, no advertising, no analytics tools and no tracking. We do not receive your in-app data and we do not sell personal data.
 
 ## 1. Who we are and what this policy covers
 
-HexOryx Apps is the name used by the independent developer listed on WordWick's App Store page ("we", "us"). We are responsible for the limited personal data that reaches us, described in section 3.
+Hex Oryx is the name used by the independent developer listed on WordWick's App Store page ("we", "us"). We are responsible for the limited personal data that reaches us, described in section 3.
 
 This policy covers WordWick on iPhone, iPad and Apple Watch, its widgets, our support email and these web pages.
 
@@ -22,7 +22,7 @@ We cannot see this data. It is used only to run the app.
 
 | Data | Required? | Used for |
 | --- | --- | --- |
-| Name | Yes, at setup | Greeting you and showing your profile |
+| Name | Optional | Greeting you and showing your profile |
 | Sex, date of birth, email address, country, learning goal, profile photo | Optional | Completing your profile |
 | Level test result, favourites, saved words, words seen, chosen categories | As you use the app | Choosing and organising words |
 | Active days, streak and the date your profile was created | Automatic | Streaks, awards and your profile |
@@ -95,6 +95,6 @@ We may update this policy when the app or the law changes. The new version will 
 
 ## 13. Contact us
 
-HexOryx Apps · [hexoryxapps.support@gmail.com](mailto:hexoryxapps.support@gmail.com)
+Hex Oryx · [hexoryxapps.support@gmail.com](mailto:hexoryxapps.support@gmail.com)
 
 [WordWick home](./) · [Support](support)
